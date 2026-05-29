@@ -1,0 +1,14 @@
+Interview question
+
+explain life cycle of a component 
+    component did mount
+        it is first render
+        all useEffect will run 
+        clean function will not execute
+    component did update
+        it is second,third... render
+        useEffect depends on dependency
+        clean up function will execute
+    component did unmount
+        remove component
+        clean up function will execute
